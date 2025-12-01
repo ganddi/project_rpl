@@ -54,6 +54,14 @@ class ItemsTableSeeder extends Seeder
                 'image_url' => 'https://p19-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/bc8c533a4acf434a977ae61159d464e8~tplv-aphluv4xwc-white-pad-v1:1600:1600.jpeg?lk3s=0ccea506&x-expires=1764609108&x-signature=urW1ZIuJ4aaM4iy8AEck%2BjP%2BL%2Bg%3D&x-signature-webp=mVZLsOe68hc0eEb%2FKXFm6imEvC4%3D',
                 'created_at' => now(),
             ],
+            [
+                'id' => 6,
+                'name' => 'Portable Gas Canister',
+                'description' => 'Hike n Run Portable Gas Canister Camping Hiking Terisi 110gr',
+                'price_per_day' => 7000.00,
+                'image_url' => 'https://down-id.img.susercontent.com/file/sg-11134201-8257s-mg66wxjxpcekfa@resize_w900_nl.webp',
+                'created_at' => now(),
+            ],
         ]);
     }
 }

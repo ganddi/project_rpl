@@ -33,9 +33,6 @@ class AuthController extends Controller
         $request->session()->regenerate();
         if(Auth::user()->role === 'admin'){
         return redirect()->route('lihatItem')->with('success','Login berhasil');}
-
-        elseif(Auth::user()->role === 'pemilik'){
-        return redirect()->route('pemilik')->with('success','Login berhasil');}
         
         elseif(Auth::user()->role === 'penyewa'){
         return redirect()->route('penyewa')->with('success','Login berhasil');}
